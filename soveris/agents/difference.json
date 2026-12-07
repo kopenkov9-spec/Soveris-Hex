@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "name": "difference",
+  "inputs": 2,
+  "states": 0,
+  "nodes": [
+    {
+      "indices": [
+        0,
+        1
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        0,
+        1
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        3
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "relu"
+    },
+    {
+      "indices": [
+        3
+      ],
+      "weights": [
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "relu"
+    },
+    {
+      "indices": [
+        4,
+        5
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    }
+  ],
+  "outputs": [
+    2,
+    6
+  ],
+  "state_outputs": [],
+  "description": "difference",
+  "formula": "left-right; |left-right|",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0,
+        -1.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0,
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0,
+        1.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0,
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0,
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0,
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "sensor",
+      5
+    ],
+    [
+      "sensor",
+      6
+    ]
+  ],
+  "period": 1,
+  "ttl": 0.3,
+  "group": "cognitive"
+}

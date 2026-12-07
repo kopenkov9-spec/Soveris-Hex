@@ -1,0 +1,126 @@
+{
+  "_links": {
+    "self": {
+      "href": "/api/v2/datasets/doi%3A10.6078%2FD18D99"
+    },
+    "stash:versions": {
+      "href": "/api/v2/datasets/doi%3A10.6078%2FD18D99/versions"
+    },
+    "stash:version": {
+      "href": "/api/v2/versions/107996"
+    },
+    "stash:download": {
+      "href": "/api/v2/datasets/doi%3A10.6078%2FD18D99/download"
+    },
+    "curies": [
+      {
+        "name": "stash",
+        "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+        "templated": "true"
+      }
+    ]
+  },
+  "identifier": "doi:10.6078/D18D99",
+  "id": 64053,
+  "storageSize": 4517823,
+  "relatedPublicationISSN": "0340-7594",
+  "title": "Data from: Jump takeoff in a small jumping spider",
+  "authors": [
+    {
+      "firstName": "Erin",
+      "lastName": "Brandt",
+      "email": "ebrandt3@uwo.ca",
+      "affiliation": "Western University",
+      "affiliationROR": "https://ror.org/02grkyz14",
+      "affiliations": [
+        {
+          "organization": "Western University",
+          "identifier": "https://ror.org/02grkyz14"
+        }
+      ],
+      "orcid": "0000-0003-3343-0552"
+    },
+    {
+      "firstName": "Yoshan",
+      "lastName": "Sasiharan",
+      "email": "ysasihar@uwo.ca",
+      "affiliation": "Western University",
+      "affiliationROR": "https://ror.org/02grkyz14",
+      "affiliations": [
+        {
+          "organization": "Western University",
+          "identifier": "https://ror.org/02grkyz14"
+        }
+      ]
+    },
+    {
+      "firstName": "Damian",
+      "lastName": "Elias",
+      "email": "doelias@berkeley.edu",
+      "affiliation": "University of California, Berkeley",
+      "affiliationROR": "https://ror.org/01an7q238",
+      "affiliations": [
+        {
+          "organization": "University of California, Berkeley",
+          "identifier": "https://ror.org/01an7q238"
+        }
+      ]
+    },
+    {
+      "firstName": "Natasha",
+      "lastName": "Mhatre",
+      "email": "nmhatre@uwo.ca",
+      "affiliation": "Western University",
+      "affiliationROR": "https://ror.org/02grkyz14",
+      "affiliations": [
+        {
+          "organization": "Western University",
+          "identifier": "https://ror.org/02grkyz14"
+        }
+      ],
+      "orcid": "0000-0002-3618-306X"
+    }
+  ],
+  "abstract": "<p>Jumping in animals presents an interesting locomotory strategy as it requires the generation of large forces and accurate timing. Jumping in arachnids is further complicated by their semi-hydraulic locomotion system. Among arachnids, jumping spiders (Family Salticidae) are agile and dexterous jumpers. However, less is known about jumping in small salticid species. Here we used <em>Habronattus conjunctus</em>, a small jumping spider (body length ~4.5 mm) to examine its jumping performance and compare it to that of other jumping spiders and insects. We also explored how legs are used during the takeoff phase of jumps. Jumps were staged between two raised platforms. We analyzed jumping videos with DeepLabCut to track 21 points on the cephalothorax, abdomen, and legs. By analyzing leg liftoff and extension patterns, we found evidence that <em>H. conjunctus </em>primarily uses the third legs to power jumps. We also found that <em>H. conjunctus </em>jumps achieve lower takeoff speeds and accelerations than most other jumping arthropods, including other jumping spiders. <em>H. conjunctus </em>takeoff time was similar to other jumping arthropods of the same body mass. We discuss the mechanical benefits and drawbacks of a semi-hydraulic system of locomotion and consider how small spiders may extract dexterous jumps from this system.</p>\r\n",
+  "funders": [
+    {
+      "organization": "Natural Sciences and Engineering Research Council of Canada",
+      "identifierType": "ror",
+      "identifier": "https://ror.org/01h531d29",
+      "awardNumber": ""
+    },
+    {
+      "organization": "U.S. National Science Foundation",
+      "identifierType": "ror",
+      "identifier": "https://ror.org/021nxhr62",
+      "awardNumber": ""
+    }
+  ],
+  "fieldOfScience": "Biological sciences",
+  "methods": "<p>These data were collected by tracking the trajectories of spiders (<em>Habroanttus conjunctus)</em> jumping. We used DeepLabCut to track the trajectories. We used Matlab to extract the relevant angles and kinematic variables that are included here.</p>\r\n",
+  "usageNotes": "<p>These files contain the data necessary to generate the figures in the paper. We did not include the dataset for other species used in the meta-analysis. This can be obtained from the supplementary data of Nabawy et al 2018.</p>\r\n",
+  "relatedWorks": [
+    {
+      "relationship": "primary_article",
+      "identifierType": "DOI",
+      "identifier": "https://doi.org/10.1007/s00359-021-01473-7"
+    }
+  ],
+  "versionNumber": 3,
+  "versionStatus": "submitted",
+  "curationStatus": "Published",
+  "versionChanges": "metadata_changed",
+  "publicationDate": "2021-03-03",
+  "lastModificationDate": "2021-03-03",
+  "visibility": "public",
+  "sharingLink": "http://datadryad.org/dataset/doi:10.6078/D18D99",
+  "changedFields": [
+    "none"
+  ],
+  "license": "https://spdx.org/licenses/CC0-1.0.html",
+  "metrics": {
+    "views": 308,
+    "downloads": 90,
+    "citations": 1
+  }
+}

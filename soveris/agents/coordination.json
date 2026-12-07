@@ -1,0 +1,512 @@
+{
+  "version": 1,
+  "name": "coordination",
+  "inputs": 9,
+  "states": 2,
+  "nodes": [
+    {
+      "indices": [
+        6,
+        7
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        6,
+        7
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        11,
+        12
+      ],
+      "weights": [
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        13,
+        8
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        13,
+        8
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        14,
+        15
+      ],
+      "weights": [
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        0,
+        3
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        0,
+        3
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        17,
+        18
+      ],
+      "weights": [
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        19,
+        16
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        19,
+        16
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        20,
+        21
+      ],
+      "weights": [
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        1,
+        4
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        1,
+        4
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        23,
+        24
+      ],
+      "weights": [
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        2,
+        5
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        2,
+        5
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        26,
+        27
+      ],
+      "weights": [
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        25,
+        28
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        29,
+        16
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        29,
+        16
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        30,
+        31
+      ],
+      "weights": [
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        22,
+        9
+      ],
+      "weights": [
+        0.65,
+        0.35
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        33
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "signed"
+    },
+    {
+      "indices": [
+        32,
+        10
+      ],
+      "weights": [
+        0.65,
+        0.35
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        35
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "signed"
+    }
+  ],
+  "outputs": [
+    34,
+    36
+  ],
+  "state_outputs": [
+    34,
+    36
+  ],
+  "description": "coordination",
+  "formula": "distributed proposal readout; u=.65*selected_proposal*stride*suppression*reliability+.35*u_prev",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "initial_state": [
+        0.0,
+        0.0
+      ],
+      "output": [
+        -0.65,
+        -1.0
+      ],
+      "next_state": [
+        -0.65,
+        -1.0
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "initial_state": [
+        -0.65,
+        -1.0
+      ],
+      "output": [
+        0.42250000000000004,
+        0.9500000000000001
+      ],
+      "next_state": [
+        0.42250000000000004,
+        0.9500000000000001
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [
+        0.42250000000000004,
+        0.9500000000000001
+      ],
+      "output": [
+        0.147875,
+        0.3325
+      ],
+      "next_state": [
+        0.147875,
+        0.3325
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [
+        0.147875,
+        0.3325
+      ],
+      "output": [
+        0.05175625,
+        0.11637499999999999
+      ],
+      "next_state": [
+        0.05175625,
+        0.11637499999999999
+      ],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "alternatives",
+      0
+    ],
+    [
+      "alternatives",
+      1
+    ],
+    [
+      "alternatives",
+      2
+    ],
+    [
+      "actions",
+      0
+    ],
+    [
+      "actions",
+      1
+    ],
+    [
+      "actions",
+      2
+    ],
+    [
+      "actions",
+      3
+    ],
+    [
+      "suppression",
+      0
+    ],
+    [
+      "metacognition",
+      0
+    ]
+  ],
+  "period": 1,
+  "ttl": 0.3,
+  "group": "cognitive"
+}

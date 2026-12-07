@@ -1,0 +1,8 @@
+{
+  "state": "stopped",
+  "iteration": 1168,
+  "accepted_updates": 593,
+  "world_profile": "routes",
+  "trainable_parameters": 30635,
+  "stage": "ready for manual continuation"
+}

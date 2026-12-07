@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "name": "alternatives",
+  "inputs": 3,
+  "states": 0,
+  "nodes": [
+    {
+      "indices": [
+        0,
+        1
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 1e-05,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        3
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": -0.0,
+      "activation": "step"
+    },
+    {
+      "indices": [
+        0,
+        2
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 2e-05,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        5
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": -0.0,
+      "activation": "step"
+    },
+    {
+      "indices": [
+        4,
+        6
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        4,
+        6
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        7,
+        8
+      ],
+      "weights": [
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        1,
+        0
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": -1e-05,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        10
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": -0.0,
+      "activation": "step"
+    },
+    {
+      "indices": [
+        1,
+        2
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 1e-05,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        12
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": -0.0,
+      "activation": "step"
+    },
+    {
+      "indices": [
+        11,
+        13
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        11,
+        13
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        14,
+        15
+      ],
+      "weights": [
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        2,
+        0
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": -2e-05,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        17
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": -0.0,
+      "activation": "step"
+    },
+    {
+      "indices": [
+        2,
+        1
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": -1e-05,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        19
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": -0.0,
+      "activation": "step"
+    },
+    {
+      "indices": [
+        18,
+        20
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        18,
+        20
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        21,
+        22
+      ],
+      "weights": [
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    }
+  ],
+  "outputs": [
+    9,
+    16,
+    23
+  ],
+  "state_outputs": [],
+  "description": "alternatives",
+  "formula": "pairwise threshold competition; one-hot maximum with deterministic tie biases",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "initial_state": [],
+      "output": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "initial_state": [],
+      "output": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "planning",
+      0
+    ],
+    [
+      "planning",
+      1
+    ],
+    [
+      "planning",
+      2
+    ]
+  ],
+  "period": 2,
+  "ttl": 0.3,
+  "group": "cognitive"
+}

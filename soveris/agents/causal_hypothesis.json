@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "name": "causal_hypothesis",
+  "inputs": 2,
+  "states": 2,
+  "nodes": [
+    {
+      "indices": [
+        2,
+        1
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        2,
+        1
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        4,
+        5
+      ],
+      "weights": [
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        3,
+        6
+      ],
+      "weights": [
+        0.9,
+        0.1
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    }
+  ],
+  "outputs": [
+    7
+  ],
+  "state_outputs": [
+    0,
+    7
+  ],
+  "description": "causal hypothesis",
+  "formula": "lagged intervention/outcome association only; confounding is not resolved",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0,
+        -1.0
+      ],
+      "initial_state": [
+        0.0,
+        0.0
+      ],
+      "output": [
+        0.0
+      ],
+      "next_state": [
+        -1.0,
+        0.0
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0,
+        1.0
+      ],
+      "initial_state": [
+        -1.0,
+        0.0
+      ],
+      "output": [
+        -0.1
+      ],
+      "next_state": [
+        1.0,
+        -0.1
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0
+      ],
+      "initial_state": [
+        1.0,
+        -0.1
+      ],
+      "output": [
+        -0.09000000000000001
+      ],
+      "next_state": [
+        0.0,
+        -0.09000000000000001
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0
+      ],
+      "initial_state": [
+        0.0,
+        -0.09000000000000001
+      ],
+      "output": [
+        -0.08100000000000002
+      ],
+      "next_state": [
+        0.0,
+        -0.08100000000000002
+      ],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "coordination",
+      0
+    ],
+    [
+      "sensor",
+      13
+    ]
+  ],
+  "period": 2,
+  "ttl": 0.3,
+  "group": "cognitive"
+}

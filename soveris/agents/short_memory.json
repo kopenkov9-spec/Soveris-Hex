@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "name": "short_memory",
+  "inputs": 2,
+  "states": 1,
+  "nodes": [
+    {
+      "indices": [
+        1
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "unit"
+    },
+    {
+      "indices": [
+        3,
+        0
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        3,
+        0
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        4,
+        5
+      ],
+      "weights": [
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        3
+      ],
+      "weights": [
+        -1.0
+      ],
+      "bias": 1.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        7,
+        2
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        7,
+        2
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        8,
+        9
+      ],
+      "weights": [
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        6,
+        10
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    }
+  ],
+  "outputs": [
+    11
+  ],
+  "state_outputs": [
+    11
+  ],
+  "description": "short memory",
+  "formula": "m = gate*cue+(1-gate)*m; externally gated sample/hold",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0,
+        -1.0
+      ],
+      "initial_state": [
+        0.0
+      ],
+      "output": [
+        0.0
+      ],
+      "next_state": [
+        0.0
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0,
+        1.0
+      ],
+      "initial_state": [
+        0.0
+      ],
+      "output": [
+        1.0
+      ],
+      "next_state": [
+        1.0
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0
+      ],
+      "initial_state": [
+        1.0
+      ],
+      "output": [
+        1.0
+      ],
+      "next_state": [
+        1.0
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0
+      ],
+      "initial_state": [
+        1.0
+      ],
+      "output": [
+        1.0
+      ],
+      "next_state": [
+        1.0
+      ],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "sensor",
+      12
+    ],
+    [
+      "sensor",
+      16
+    ]
+  ],
+  "period": 1,
+  "ttl": 0.3,
+  "group": "cognitive"
+}

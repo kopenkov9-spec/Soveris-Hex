@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "name": "priority",
+  "inputs": 3,
+  "states": 0,
+  "nodes": [
+    {
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "weights": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        3
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "unit"
+    }
+  ],
+  "outputs": [
+    4
+  ],
+  "state_outputs": [],
+  "description": "priority",
+  "formula": ".6*risk+.2*resource_priority+.2*curiosity",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "initial_state": [],
+      "output": [
+        1.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "risk",
+      0
+    ],
+    [
+      "resources",
+      0
+    ],
+    [
+      "curiosity",
+      0
+    ]
+  ],
+  "period": 1,
+  "ttl": 0.3,
+  "group": "cognitive"
+}

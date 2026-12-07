@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "name": "reflex_2",
+  "inputs": 4,
+  "states": 0,
+  "nodes": [
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "weights": [
+        -0.2,
+        -0.3,
+        0.3,
+        0.2
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        4
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "signed"
+    }
+  ],
+  "outputs": [
+    5
+  ],
+  "state_outputs": [],
+  "description": "reflex 2",
+  "formula": "bounded phase correction -.2*support_loss-.3*slip+.3*joint_margin+.2*support; added to learned phase rate",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "leg_2",
+      6
+    ],
+    [
+      "leg_2",
+      3
+    ],
+    [
+      "leg_2",
+      4
+    ],
+    [
+      "leg_2",
+      1
+    ]
+  ],
+  "period": 1,
+  "ttl": 0.3,
+  "group": "reflex"
+}

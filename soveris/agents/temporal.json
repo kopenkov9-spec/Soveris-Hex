@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "name": "temporal",
+  "inputs": 1,
+  "states": 1,
+  "nodes": [
+    {
+      "indices": [
+        0,
+        1
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        2
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": -1.0,
+      "activation": "step"
+    },
+    {
+      "indices": [
+        2,
+        3
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    }
+  ],
+  "outputs": [
+    4,
+    3
+  ],
+  "state_outputs": [
+    4
+  ],
+  "description": "temporal",
+  "formula": "phase=(previous+dt) mod 1 for dt in [0,1]",
+  "domain": [
+    [
+      0,
+      1
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        0
+      ],
+      "initial_state": [
+        0.0
+      ],
+      "output": [
+        0.0,
+        0.0
+      ],
+      "next_state": [
+        0.0
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1
+      ],
+      "initial_state": [
+        0.0
+      ],
+      "output": [
+        0.0,
+        1.0
+      ],
+      "next_state": [
+        0.0
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.5
+      ],
+      "initial_state": [
+        0.0
+      ],
+      "output": [
+        0.5,
+        0.0
+      ],
+      "next_state": [
+        0.5
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0
+      ],
+      "initial_state": [
+        0.5
+      ],
+      "output": [
+        0.5,
+        0.0
+      ],
+      "next_state": [
+        0.5
+      ],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "clock",
+      0
+    ]
+  ],
+  "period": 1,
+  "ttl": 0.3,
+  "group": "cognitive"
+}

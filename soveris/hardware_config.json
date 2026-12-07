@@ -1,0 +1,11 @@
+{
+  "motor_config": {
+    "bus_w": 500.0,
+    "damping": 3.0,
+    "joint_w": 50.0,
+    "kp": 30.0,
+    "speed_rad_s": 20.0,
+    "stall_nm": 7.0
+  },
+  "payload_mode": 0.0
+}

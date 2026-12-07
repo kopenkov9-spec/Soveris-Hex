@@ -1,0 +1,239 @@
+{
+  "version": 1,
+  "name": "prediction_error",
+  "inputs": 4,
+  "states": 2,
+  "nodes": [
+    {
+      "indices": [
+        0,
+        4
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        6
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "relu"
+    },
+    {
+      "indices": [
+        6
+      ],
+      "weights": [
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "relu"
+    },
+    {
+      "indices": [
+        7,
+        8
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        1,
+        5
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        10
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "relu"
+    },
+    {
+      "indices": [
+        10
+      ],
+      "weights": [
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "relu"
+    },
+    {
+      "indices": [
+        11,
+        12
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        9,
+        13
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    }
+  ],
+  "outputs": [
+    14
+  ],
+  "state_outputs": [
+    2,
+    3
+  ],
+  "description": "prediction error",
+  "formula": "L1 error against forecast stored at previous activation",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "initial_state": [
+        0.0,
+        0.0
+      ],
+      "output": [
+        1.0
+      ],
+      "next_state": [
+        -1.0,
+        -1.0
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "initial_state": [
+        -1.0,
+        -1.0
+      ],
+      "output": [
+        2.0
+      ],
+      "next_state": [
+        1.0,
+        1.0
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [
+        1.0,
+        1.0
+      ],
+      "output": [
+        1.0
+      ],
+      "next_state": [
+        0.0,
+        0.0
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [
+        0.0,
+        0.0
+      ],
+      "output": [
+        0.0
+      ],
+      "next_state": [
+        0.0,
+        0.0
+      ],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "sensor",
+      2
+    ],
+    [
+      "sensor",
+      3
+    ],
+    [
+      "prediction",
+      0
+    ],
+    [
+      "prediction",
+      1
+    ]
+  ],
+  "period": 1,
+  "ttl": 0.3,
+  "group": "cognitive"
+}

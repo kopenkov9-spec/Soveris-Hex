@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "name": "body_model",
+  "inputs": 4,
+  "states": 0,
+  "nodes": [
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "weights": [
+        0.4,
+        0.35,
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        4
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "unit"
+    }
+  ],
+  "outputs": [
+    5
+  ],
+  "state_outputs": [],
+  "description": "body model",
+  "formula": ".4*upright+.35*support+.25*joint_margin-.25*payload; local feasibility proxy",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.75
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "sensor",
+      7
+    ],
+    [
+      "sensor",
+      8
+    ],
+    [
+      "sensor",
+      15
+    ],
+    [
+      "sensor",
+      14
+    ]
+  ],
+  "period": 1,
+  "ttl": 0.3,
+  "group": "body"
+}

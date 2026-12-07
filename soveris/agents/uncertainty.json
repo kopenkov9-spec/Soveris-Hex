@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "name": "uncertainty",
+  "inputs": 3,
+  "states": 0,
+  "nodes": [
+    {
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "weights": [
+        -0.6,
+        0.2,
+        0.2
+      ],
+      "bias": 0.6,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        3
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "unit"
+    }
+  ],
+  "outputs": [
+    4
+  ],
+  "state_outputs": [],
+  "description": "uncertainty",
+  "formula": "clip(.6*(1-vision_confidence)+.2*anomaly+.2*conflict)",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.8
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.4
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.6
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.6
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "sensor",
+      11
+    ],
+    [
+      "anomaly",
+      0
+    ],
+    [
+      "conflict",
+      0
+    ]
+  ],
+  "period": 1,
+  "ttl": 0.3,
+  "group": "cognitive"
+}

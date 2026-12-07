@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "name": "associative",
+  "inputs": 2,
+  "states": 2,
+  "nodes": [
+    {
+      "indices": [
+        0
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "unit"
+    },
+    {
+      "indices": [
+        0
+      ],
+      "weights": [
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "unit"
+    },
+    {
+      "indices": [
+        4,
+        1
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        4,
+        1
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        6,
+        7
+      ],
+      "weights": [
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        2,
+        8
+      ],
+      "weights": [
+        0.95,
+        0.05
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        5,
+        1
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        5,
+        1
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        10,
+        11
+      ],
+      "weights": [
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        3,
+        12
+      ],
+      "weights": [
+        0.95,
+        0.05
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        9,
+        13
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    }
+  ],
+  "outputs": [
+    14
+  ],
+  "state_outputs": [
+    9,
+    13
+  ],
+  "description": "associative",
+  "formula": "two-key exponentially decayed cue/outcome association; no semantic memory",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0,
+        -1.0
+      ],
+      "initial_state": [
+        0.0,
+        0.0
+      ],
+      "output": [
+        0.05
+      ],
+      "next_state": [
+        0.0,
+        -0.05
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0,
+        1.0
+      ],
+      "initial_state": [
+        0.0,
+        -0.05
+      ],
+      "output": [
+        0.0975
+      ],
+      "next_state": [
+        0.05,
+        -0.0475
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0
+      ],
+      "initial_state": [
+        0.05,
+        -0.0475
+      ],
+      "output": [
+        0.092625
+      ],
+      "next_state": [
+        0.0475,
+        -0.045125
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0
+      ],
+      "initial_state": [
+        0.0475,
+        -0.045125
+      ],
+      "output": [
+        0.08799375
+      ],
+      "next_state": [
+        0.045125,
+        -0.04286875
+      ],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "sensor",
+      12
+    ],
+    [
+      "sensor",
+      13
+    ]
+  ],
+  "period": 1,
+  "ttl": 0.3,
+  "group": "cognitive"
+}

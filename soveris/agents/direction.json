@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "name": "direction",
+  "inputs": 2,
+  "states": 0,
+  "nodes": [
+    {
+      "indices": [
+        0
+      ],
+      "weights": [
+        4.0
+      ],
+      "bias": 0.0,
+      "activation": "signed"
+    },
+    {
+      "indices": [
+        1
+      ],
+      "weights": [
+        4.0
+      ],
+      "bias": 0.0,
+      "activation": "signed"
+    }
+  ],
+  "outputs": [
+    2,
+    3
+  ],
+  "state_outputs": [],
+  "description": "direction",
+  "formula": "saturating body-frame goal direction",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0,
+        -1.0
+      ],
+      "initial_state": [],
+      "output": [
+        -1.0,
+        -1.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0,
+        1.0
+      ],
+      "initial_state": [],
+      "output": [
+        1.0,
+        1.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0,
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0,
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "spatial",
+      0
+    ],
+    [
+      "spatial",
+      1
+    ]
+  ],
+  "period": 1,
+  "ttl": 0.3,
+  "group": "cognitive"
+}

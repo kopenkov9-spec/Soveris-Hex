@@ -1,0 +1,158 @@
+{
+  "url_public_html": "https://figshare.com/articles/dataset/Dataset_S1_for_Unsupervised_learning_reveals_rapid_gait_adaption_after_leg_loss_and_regrowth_in_spiders/28229174/3",
+  "files": [
+    {
+      "id": 51845288,
+      "name": "Data files.zip",
+      "size": 871978230,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/51845288",
+      "supplied_md5": "33746794b2a771de7e52cb9b30d191f1",
+      "computed_md5": "33746794b2a771de7e52cb9b30d191f1",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 51845255,
+      "name": "Metadata.pdf",
+      "size": 186338,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/51845255",
+      "supplied_md5": "2d17b32fc01081d5f0b95c51c29d96bf",
+      "computed_md5": "2d17b32fc01081d5f0b95c51c29d96bf",
+      "mimetype": "application/pdf"
+    },
+    {
+      "id": 52578359,
+      "name": "Matlab code.zip",
+      "size": 141865,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/52578359",
+      "supplied_md5": "aac0efca96bc7e23ffac83f36bf03f46",
+      "computed_md5": "aac0efca96bc7e23ffac83f36bf03f46",
+      "mimetype": "application/zip"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 6170417,
+      "full_name": "Suzanne Kane",
+      "first_name": "Suzanne",
+      "last_name": "Kane",
+      "is_active": true,
+      "url_name": "Suzanne_Kane",
+      "orcid_id": ""
+    },
+    {
+      "id": 11212662,
+      "full_name": "S. Tonia Hsieh",
+      "first_name": "S.",
+      "last_name": "Tonia Hsieh",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 11212659,
+      "full_name": "Michael F. Ochs",
+      "first_name": "Michael F.",
+      "last_name": "Ochs",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 20576076,
+      "full_name": "Brooke L. Quinn",
+      "first_name": "Brooke",
+      "last_name": "L. Quinn",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 20576081,
+      "full_name": "Sarah Xi",
+      "first_name": "Sarah",
+      "last_name": "Xi",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 20576082,
+      "full_name": "Xuanyi Wu",
+      "first_name": "Xuanyi",
+      "last_name": "Wu",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://figshare.com/articles/dataset/Dataset_S1_for_Unsupervised_learning_reveals_rapid_gait_adaption_after_leg_loss_and_regrowth_in_spiders/28229174",
+  "download_disabled": false,
+  "description": "<p dir=\"ltr\">Unsupervised learning and kinematic analyses revealed that spiders recovered normal running performance after leg regeneration and \u22641 day of autotomy, adopting new gaits and postures to recovery robustly without learning.</p>",
+  "funding": null,
+  "funding_list": [],
+  "version": 3,
+  "status": "public",
+  "size": 872306433,
+  "created_date": "2025-02-25T01:41:33Z",
+  "modified_date": "2025-02-25T01:41:34Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": null,
+    "name": null,
+    "url": null
+  },
+  "tags": [
+    "autotomy",
+    "locomotion",
+    "spider",
+    "robustness",
+    "gait",
+    "clustering",
+    "adaptation"
+  ],
+  "keywords": [
+    "autotomy",
+    "locomotion",
+    "spider",
+    "robustness",
+    "gait",
+    "clustering",
+    "adaptation"
+  ],
+  "categories": [],
+  "references": [],
+  "has_linked_file": false,
+  "citation": "Kane, Suzanne; Tonia Hsieh, S.; Ochs, Michael F.; L. Quinn, Brooke; Xi, Sarah; Wu, Xuanyi (2025). Dataset 1 for Unsupervised learning reveals rapid gait adaption after leg loss and regrowth in spiders. figshare. Dataset. https://doi.org/10.6084/m9.figshare.28229174.v3",
+  "related_materials": [],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": null,
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 28229174,
+  "title": "Dataset 1 for Unsupervised learning reveals rapid gait adaption after leg loss and regrowth in spiders",
+  "doi": "10.6084/m9.figshare.28229174.v3",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/28229174",
+  "published_date": "2025-02-25T01:41:33Z",
+  "thumb": "https://s3-eu-west-1.amazonaws.com/pfigshare-u-previews/51845255/thumb.png",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": null,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/28229174",
+  "url_public_api": "https://api.figshare.com/v2/articles/28229174",
+  "url_private_html": "https://figshare.com/account/articles/28229174",
+  "timeline": {},
+  "resource_title": null,
+  "resource_doi": null
+}

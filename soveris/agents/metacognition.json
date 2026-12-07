@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "name": "metacognition",
+  "inputs": 4,
+  "states": 0,
+  "nodes": [
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "weights": [
+        0.5,
+        -0.25,
+        0.25,
+        0.1
+      ],
+      "bias": 0.25,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        4
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "unit"
+    }
+  ],
+  "outputs": [
+    5
+  ],
+  "state_outputs": [],
+  "description": "metacognition",
+  "formula": "bounded signal reliability score; not self-awareness",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.85
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.25
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.25
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "sensor",
+      11
+    ],
+    [
+      "uncertainty",
+      0
+    ],
+    [
+      "similarity",
+      0
+    ],
+    [
+      "outcome",
+      0
+    ]
+  ],
+  "period": 1,
+  "ttl": 0.3,
+  "group": "cognitive"
+}

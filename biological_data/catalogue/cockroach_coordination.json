@@ -1,0 +1,88 @@
+{
+  "_links": {
+    "self": {
+      "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.4vk610r"
+    },
+    "stash:versions": {
+      "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.4vk610r/versions"
+    },
+    "stash:version": {
+      "href": "/api/v2/versions/29280"
+    },
+    "stash:download": {
+      "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.4vk610r/download"
+    },
+    "curies": [
+      {
+        "name": "stash",
+        "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+        "templated": "true"
+      }
+    ]
+  },
+  "identifier": "doi:10.5061/dryad.4vk610r",
+  "id": 28060,
+  "storageSize": 144632066,
+  "relatedPublicationISSN": "2041-1723",
+  "title": "Data from: Information-based centralization of locomotion in animals and robots",
+  "authors": [
+    {
+      "firstName": "Izaak D.",
+      "lastName": "Neveln"
+    },
+    {
+      "firstName": "Amoolya",
+      "lastName": "Tirumalai"
+    },
+    {
+      "firstName": "Simon",
+      "lastName": "Sponberg"
+    }
+  ],
+  "abstract": "The centralization of locomotor control from weak and local coupling to strong and global is hard to assess outside of particular modeling frameworks. We developed an empirical, model-free measure of centralization that compares information between control signals and both global and local states. A second measure,  co-information, quantifies the net redundancy in global and local control. We first validate that our measures predict centralization in simulations of phase-coupled oscillators. We then test how centralization changes with speed in a freely running cockroach. Surprisingly, across all speeds centralization is constant and  muscle activity is more informative of the global kinematic state (the averages of all legs) than the local state of that muscle\u2019s leg. Finally we use a legged robot to show that mechanical coupling alone can change the centralization of legged locomotion. The results of these systems span a design space of centralization and co-information for biological and robotic systems.",
+  "funders": [
+    {
+      "organization": "Division of Physics",
+      "identifierType": "ror",
+      "identifier": "https://ror.org/04ap5x931",
+      "awardNumber": "1554790",
+      "awardTitle": "CAREER: A Framework for Revealing How Locomotor Control Emerges from the reciprocal Interactions of Neural and Mechanical Systems"
+    }
+  ],
+  "keywords": [
+    "Information theory"
+  ],
+  "usageNotes": "<div class=\"o-metadata__file-usage-entry\"><h4 class=\"o-heading__level3-file-title\">Centralization_data</h4><div class=\"o-metadata__file-description\">Contains matlab files containing data and a text README file that explains the data within the files</div><div class=\"o-metadata__file-name\"></div><div class=\"o-metadata__file-name\"></div></div>",
+  "relatedWorks": [
+    {
+      "relationship": "primary_article",
+      "identifierType": "DOI",
+      "identifier": "https://doi.org/10.1038/s41467-019-11613-y"
+    }
+  ],
+  "versionNumber": 2,
+  "versionStatus": "submitted",
+  "curationStatus": "Published",
+  "versionChanges": "files_changed",
+  "publicationDate": "2019-08-25",
+  "lastModificationDate": "2019-09-23",
+  "visibility": "public",
+  "sharingLink": "http://datadryad.org/dataset/doi:10.5061/dryad.4vk610r",
+  "changedFields": [
+    "funders",
+    [
+      {
+        "index": 0,
+        "name": "Division of Physics",
+        "title": "CAREER: A Framework for Revealing How Locomotor Control Emerges from the reciprocal Interactions of Neural and Mechanical Systems"
+      }
+    ],
+    "data_files"
+  ],
+  "license": "https://spdx.org/licenses/CC0-1.0.html",
+  "metrics": {
+    "views": 231,
+    "downloads": 26,
+    "citations": 1
+  }
+}

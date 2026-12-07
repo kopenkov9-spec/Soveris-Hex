@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "name": "distance",
+  "inputs": 2,
+  "states": 0,
+  "nodes": [
+    {
+      "indices": [
+        0
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "relu"
+    },
+    {
+      "indices": [
+        0
+      ],
+      "weights": [
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "relu"
+    },
+    {
+      "indices": [
+        2,
+        3
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        1
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "relu"
+    },
+    {
+      "indices": [
+        1
+      ],
+      "weights": [
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "relu"
+    },
+    {
+      "indices": [
+        5,
+        6
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        4,
+        7
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    }
+  ],
+  "outputs": [
+    8
+  ],
+  "state_outputs": [],
+  "description": "distance",
+  "formula": "L1 distance in normalized goal coordinates; not Euclidean range",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0,
+        -1.0
+      ],
+      "initial_state": [],
+      "output": [
+        2.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0,
+        1.0
+      ],
+      "initial_state": [],
+      "output": [
+        2.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "sensor",
+      0
+    ],
+    [
+      "sensor",
+      1
+    ]
+  ],
+  "period": 1,
+  "ttl": 0.3,
+  "group": "cognitive"
+}

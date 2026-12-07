@@ -1,0 +1,343 @@
+{
+  "records": [
+    {
+      "id": "fly1_000000",
+      "split": "train",
+      "accepted": true,
+      "physics": {
+        "accepted": true,
+        "tracking_rms_rad": 0.01625011720358576,
+        "min_up": 0.9999130107045962,
+        "falls": 0,
+        "tested_frames": 64,
+        "total_frames": 64,
+        "complete": true,
+        "speed_saturation": 0.0,
+        "reason": "finite physics feasibility probe, not proof for all terrains",
+        "mass_kg": 3.4600000232458115,
+        "friction": 2.0,
+        "actuator": {
+          "stall_nm": 7.0,
+          "speed_rad_s": 20.0,
+          "joint_w": 50.0,
+          "bus_w": 500.0,
+          "kp": 30.0,
+          "damping": 3.0
+        }
+      },
+      "source_sha256": "0c8065efcbeb539d46708844d9bb67cf398b480fe3d007b43eb3d3a2949a001b",
+      "time_scale": 2.969570683425058
+    },
+    {
+      "id": "fly1_000256",
+      "split": "train",
+      "accepted": true,
+      "physics": {
+        "accepted": true,
+        "tracking_rms_rad": 0.05166787255892523,
+        "min_up": 0.999434913376433,
+        "falls": 0,
+        "tested_frames": 64,
+        "total_frames": 64,
+        "complete": true,
+        "speed_saturation": 0.0,
+        "reason": "finite physics feasibility probe, not proof for all terrains",
+        "mass_kg": 3.4600000232458115,
+        "friction": 2.0,
+        "actuator": {
+          "stall_nm": 7.0,
+          "speed_rad_s": 20.0,
+          "joint_w": 50.0,
+          "bus_w": 500.0,
+          "kp": 30.0,
+          "damping": 3.0
+        }
+      },
+      "source_sha256": "0c8065efcbeb539d46708844d9bb67cf398b480fe3d007b43eb3d3a2949a001b",
+      "time_scale": 4.264763874140386
+    },
+    {
+      "id": "fly1_000512",
+      "split": "train",
+      "accepted": true,
+      "physics": {
+        "accepted": true,
+        "tracking_rms_rad": 0.0588908438876462,
+        "min_up": 0.9993285599678384,
+        "falls": 0,
+        "tested_frames": 64,
+        "total_frames": 64,
+        "complete": true,
+        "speed_saturation": 0.0,
+        "reason": "finite physics feasibility probe, not proof for all terrains",
+        "mass_kg": 3.4600000232458115,
+        "friction": 2.0,
+        "actuator": {
+          "stall_nm": 7.0,
+          "speed_rad_s": 20.0,
+          "joint_w": 50.0,
+          "bus_w": 500.0,
+          "kp": 30.0,
+          "damping": 3.0
+        }
+      },
+      "source_sha256": "0c8065efcbeb539d46708844d9bb67cf398b480fe3d007b43eb3d3a2949a001b",
+      "time_scale": 4.032194840141393
+    },
+    {
+      "id": "fly1_000768",
+      "split": "train",
+      "accepted": true,
+      "physics": {
+        "accepted": true,
+        "tracking_rms_rad": 0.05466825541184532,
+        "min_up": 0.999583890353453,
+        "falls": 0,
+        "tested_frames": 64,
+        "total_frames": 64,
+        "complete": true,
+        "speed_saturation": 0.0,
+        "reason": "finite physics feasibility probe, not proof for all terrains",
+        "mass_kg": 3.4600000232458115,
+        "friction": 2.0,
+        "actuator": {
+          "stall_nm": 7.0,
+          "speed_rad_s": 20.0,
+          "joint_w": 50.0,
+          "bus_w": 500.0,
+          "kp": 30.0,
+          "damping": 3.0
+        }
+      },
+      "source_sha256": "0c8065efcbeb539d46708844d9bb67cf398b480fe3d007b43eb3d3a2949a001b",
+      "time_scale": 3.5523453862159013
+    },
+    {
+      "id": "fly2_000000",
+      "split": "validation",
+      "accepted": true,
+      "physics": {
+        "accepted": true,
+        "tracking_rms_rad": 0.041750903873204515,
+        "min_up": 0.999796386990991,
+        "falls": 0,
+        "tested_frames": 64,
+        "total_frames": 64,
+        "complete": true,
+        "speed_saturation": 0.0,
+        "reason": "finite physics feasibility probe, not proof for all terrains",
+        "mass_kg": 3.4600000232458115,
+        "friction": 2.0,
+        "actuator": {
+          "stall_nm": 7.0,
+          "speed_rad_s": 20.0,
+          "joint_w": 50.0,
+          "bus_w": 500.0,
+          "kp": 30.0,
+          "damping": 3.0
+        }
+      },
+      "source_sha256": "d491a2a68edc123ab8f8562732e272486b16518384c5e1a5e5f5c3b92cfa476a",
+      "time_scale": 3.792696509334066
+    },
+    {
+      "id": "fly2_000256",
+      "split": "validation",
+      "accepted": true,
+      "physics": {
+        "accepted": true,
+        "tracking_rms_rad": 0.04565791349542542,
+        "min_up": 0.9997909605522076,
+        "falls": 0,
+        "tested_frames": 64,
+        "total_frames": 64,
+        "complete": true,
+        "speed_saturation": 0.0,
+        "reason": "finite physics feasibility probe, not proof for all terrains",
+        "mass_kg": 3.4600000232458115,
+        "friction": 2.0,
+        "actuator": {
+          "stall_nm": 7.0,
+          "speed_rad_s": 20.0,
+          "joint_w": 50.0,
+          "bus_w": 500.0,
+          "kp": 30.0,
+          "damping": 3.0
+        }
+      },
+      "source_sha256": "d491a2a68edc123ab8f8562732e272486b16518384c5e1a5e5f5c3b92cfa476a",
+      "time_scale": 3.8671555701404086
+    },
+    {
+      "id": "fly2_000512",
+      "split": "validation",
+      "accepted": true,
+      "physics": {
+        "accepted": true,
+        "tracking_rms_rad": 0.04621770793867572,
+        "min_up": 0.9997809793127108,
+        "falls": 0,
+        "tested_frames": 64,
+        "total_frames": 64,
+        "complete": true,
+        "speed_saturation": 0.0,
+        "reason": "finite physics feasibility probe, not proof for all terrains",
+        "mass_kg": 3.4600000232458115,
+        "friction": 2.0,
+        "actuator": {
+          "stall_nm": 7.0,
+          "speed_rad_s": 20.0,
+          "joint_w": 50.0,
+          "bus_w": 500.0,
+          "kp": 30.0,
+          "damping": 3.0
+        }
+      },
+      "source_sha256": "d491a2a68edc123ab8f8562732e272486b16518384c5e1a5e5f5c3b92cfa476a",
+      "time_scale": 2.8616785751330247
+    },
+    {
+      "id": "fly2_000768",
+      "split": "validation",
+      "accepted": true,
+      "physics": {
+        "accepted": true,
+        "tracking_rms_rad": 0.04993098276881254,
+        "min_up": 0.9993338650284449,
+        "falls": 0,
+        "tested_frames": 64,
+        "total_frames": 64,
+        "complete": true,
+        "speed_saturation": 0.0,
+        "reason": "finite physics feasibility probe, not proof for all terrains",
+        "mass_kg": 3.4600000232458115,
+        "friction": 2.0,
+        "actuator": {
+          "stall_nm": 7.0,
+          "speed_rad_s": 20.0,
+          "joint_w": 50.0,
+          "bus_w": 500.0,
+          "kp": 30.0,
+          "damping": 3.0
+        }
+      },
+      "source_sha256": "d491a2a68edc123ab8f8562732e272486b16518384c5e1a5e5f5c3b92cfa476a",
+      "time_scale": 3.667718572101941
+    },
+    {
+      "id": "fly3_000000",
+      "split": "test",
+      "accepted": true,
+      "physics": {
+        "accepted": true,
+        "tracking_rms_rad": 0.013738349941866238,
+        "min_up": 0.9999427075089717,
+        "falls": 0,
+        "tested_frames": 64,
+        "total_frames": 64,
+        "complete": true,
+        "speed_saturation": 0.0,
+        "reason": "finite physics feasibility probe, not proof for all terrains",
+        "mass_kg": 3.4600000232458115,
+        "friction": 2.0,
+        "actuator": {
+          "stall_nm": 7.0,
+          "speed_rad_s": 20.0,
+          "joint_w": 50.0,
+          "bus_w": 500.0,
+          "kp": 30.0,
+          "damping": 3.0
+        }
+      },
+      "source_sha256": "8f992ff6e2475cb05bb4da51d698f2cb293c06c7d2290d6d0b47c029ebac8de7",
+      "time_scale": 3.1959488290785782
+    },
+    {
+      "id": "fly3_000256",
+      "split": "test",
+      "accepted": true,
+      "physics": {
+        "accepted": true,
+        "tracking_rms_rad": 0.05686288578201841,
+        "min_up": 0.9995515346983879,
+        "falls": 0,
+        "tested_frames": 64,
+        "total_frames": 64,
+        "complete": true,
+        "speed_saturation": 0.0,
+        "reason": "finite physics feasibility probe, not proof for all terrains",
+        "mass_kg": 3.4600000232458115,
+        "friction": 2.0,
+        "actuator": {
+          "stall_nm": 7.0,
+          "speed_rad_s": 20.0,
+          "joint_w": 50.0,
+          "bus_w": 500.0,
+          "kp": 30.0,
+          "damping": 3.0
+        }
+      },
+      "source_sha256": "8f992ff6e2475cb05bb4da51d698f2cb293c06c7d2290d6d0b47c029ebac8de7",
+      "time_scale": 5.307759188662669
+    },
+    {
+      "id": "fly3_000512",
+      "split": "test",
+      "accepted": true,
+      "physics": {
+        "accepted": true,
+        "tracking_rms_rad": 0.033967774630645986,
+        "min_up": 0.9998069001600975,
+        "falls": 0,
+        "tested_frames": 64,
+        "total_frames": 64,
+        "complete": true,
+        "speed_saturation": 0.0,
+        "reason": "finite physics feasibility probe, not proof for all terrains",
+        "mass_kg": 3.4600000232458115,
+        "friction": 2.0,
+        "actuator": {
+          "stall_nm": 7.0,
+          "speed_rad_s": 20.0,
+          "joint_w": 50.0,
+          "bus_w": 500.0,
+          "kp": 30.0,
+          "damping": 3.0
+        }
+      },
+      "source_sha256": "8f992ff6e2475cb05bb4da51d698f2cb293c06c7d2290d6d0b47c029ebac8de7",
+      "time_scale": 9.038736869771135
+    },
+    {
+      "id": "fly3_000768",
+      "split": "test",
+      "accepted": true,
+      "physics": {
+        "accepted": true,
+        "tracking_rms_rad": 0.04667565835493677,
+        "min_up": 0.9996296358527793,
+        "falls": 0,
+        "tested_frames": 64,
+        "total_frames": 64,
+        "complete": true,
+        "speed_saturation": 0.0,
+        "reason": "finite physics feasibility probe, not proof for all terrains",
+        "mass_kg": 3.4600000232458115,
+        "friction": 2.0,
+        "actuator": {
+          "stall_nm": 7.0,
+          "speed_rad_s": 20.0,
+          "joint_w": 50.0,
+          "bus_w": 500.0,
+          "kp": 30.0,
+          "damping": 3.0
+        }
+      },
+      "source_sha256": "8f992ff6e2475cb05bb4da51d698f2cb293c06c7d2290d6d0b47c029ebac8de7",
+      "time_scale": 8.901475028851058
+    }
+  ],
+  "frames": 64,
+  "category": "observed fly walking",
+  "note": "Published 3D estimates; no original video. Other species/categories remain uncovered."
+}

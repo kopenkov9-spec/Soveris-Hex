@@ -1,0 +1,111 @@
+{
+  "_links": {
+    "self": {
+      "href": "/api/v2/datasets/doi%3A10.6075%2FJ0RR1WM2"
+    },
+    "stash:versions": {
+      "href": "/api/v2/datasets/doi%3A10.6075%2FJ0RR1WM2/versions"
+    },
+    "stash:version": {
+      "href": "/api/v2/versions/55387"
+    },
+    "stash:download": {
+      "href": "/api/v2/datasets/doi%3A10.6075%2FJ0RR1WM2/download"
+    },
+    "curies": [
+      {
+        "name": "stash",
+        "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+        "templated": "true"
+      }
+    ]
+  },
+  "identifier": "doi:10.6075/J0RR1WM2",
+  "id": 38588,
+  "storageSize": 2051179895,
+  "relatedPublicationISSN": "2054-5703",
+  "title": "Uneven substrates constrain walking speed in ants through modulation of stride frequency more than stride length",
+  "authors": [
+    {
+      "firstName": "Glenna",
+      "lastName": "Clifton",
+      "email": "glenna.clifton@gmail.com",
+      "affiliation": "University of California San Diego",
+      "affiliationROR": "https://ror.org/0168r3w48",
+      "affiliations": [
+        {
+          "organization": "University of California San Diego",
+          "identifier": "https://ror.org/0168r3w48"
+        }
+      ],
+      "orcid": "0000-0002-5806-7254"
+    },
+    {
+      "firstName": "David",
+      "lastName": "Holway",
+      "email": "",
+      "affiliation": ",",
+      "affiliations": [
+        {
+          "organization": ","
+        }
+      ]
+    },
+    {
+      "firstName": "Nick",
+      "lastName": "Gravish",
+      "email": "",
+      "affiliation": ",",
+      "affiliations": [
+        {
+          "organization": ","
+        }
+      ]
+    }
+  ],
+  "abstract": "Natural terrain is rarely flat. Substrate irregularities challenge walking animals to maintain stability, yet we lack quantitative assessments of walking performance and limb kinematics on naturally uneven ground. We measured how continually uneven 3D-printed substrates influence walking performance of Argentine ants by measuring walking speeds of workers from lab colonies and by testing colony-wide substrate preference in field experiments. Tracking limb motion in over 8,000 videos, we used statistical models that associate walking speed with limb kinematic parameters to compare movement over flat versus uneven ground of controlled dimensions. We found that uneven substrates reduced preferred and peak walking speeds by up to 42% and that ants actively avoided uneven terrain in the field. Observed speed reductions were modulated primarily by shifts in stride frequency instead of stride length (flat R<sup>2</sup>: 0.91 vs. 0.50), a pattern consistent across flat and uneven substrates. Mixed-effect modeling revealed that walking speeds on uneven substrates were accurately predicted based on flat walking data for over 89% of strides. Those strides that were not well modeled primarily involved limb perturbations, including missteps, active foot repositioning, and slipping. Together these findings relate kinematic mechanisms underlying walking performance on uneven terrain to ecologically-relevant measures under field conditions.",
+  "funders": [
+    {
+      "organization": "United States Army Research Office",
+      "identifierType": "ror",
+      "identifier": "https://ror.org/05epdh915",
+      "awardNumber": "W911NF-17-1-0145"
+    },
+    {
+      "organization": "Chancellor\u2019s Research Excellence Scholarship",
+      "identifier": "",
+      "awardNumber": ""
+    }
+  ],
+  "keywords": [
+    "Walking",
+    "Terrain",
+    "roughness",
+    "Linepithema humile"
+  ],
+  "usageNotes": "<p>All files are saved as .pickle and can be read into python using the pandas package and function pandas.read_pickle</p>\r\n\r\n<p>All distance variables are in pixels. 31.992 pixels per mm</p>\r\n\r\n<p>Data was tracked from videos filmed at 240 fps</p>\r\n\r\n<p>\u00a0</p>\r\n\r\n<p>GENERAL INFO FOR EACH TRACKWAY</p>\r\n\r\n<p>'ID' -\u00a0identifier for the ant (number of trackway found in given video)<br>\r\n'colony' - date of the colony collected<br>\r\n'date' - date of recording<br>\r\n'datetime' - date and time of recording<br>\r\n'substrate' - what substrate 0 = flat, 1/3/5 = checkerboards of mm dimension<br>\r\n'time' - time of recording<br>\r\n'video' - full path of video associated with trackway</p>\r\n\r\n<p>\u00a0</p>\r\n\r\n<p>\u00a0</p>\r\n\r\n<p>FULL BODY TRACKING AND ASSOCIATING OUTPUT</p>\r\n\r\n<p>'x_kal' - raw x-position output of body centroid from OpenCV contour fit, associated across frames using kalman filter<br>\r\n'y_kal'\u00a0- raw y-position output of body centroid from OpenCV contour fit, associated across frames using kalman filter<br>\r\n'angle' -\u00a0raw angle of body from OpenCV contour fit, associated across frames using kalman filter, +y axis = 0 radians<br>\r\n'frames' -\u00a0frames associated with x_kal, y_kal, x_raw, y_raw, angle, and all LEAP output<br>\r\n'area' -\u00a0area of the tracked contour from OpenCV contour fit<br>\r\n'xy_cov_matrix' - output from kalman filter associating across frames<br>\r\n'error' - norm of covariance output from kalman filter associating across frames<br>\r\n'measurements' - xhat, P, and K measurements from kalman filter\u00a0associating across frames<br>\r\n'LA' - previous version of tracking left antennal tip, should be empty<br>\r\n'RA' - previous version of tracking right antennal tip, should be empty</p>\r\n\r\n<p>\u00a0</p>\r\n\r\n<p>\u00a0</p>\r\n\r\n<p>POST-PROCESSING OUTPUT</p>\r\n\r\n<p>'x_raw' - lowpass butterworth filtered x_kal<br>\r\n'y_raw'\u00a0- lowpass butterworth filtered y_kal<br>\r\n'vfilt' - instantaneous speed of ant using x_raw, y_raw<br>\r\n'vxfilt' -\u00a0instantaneous speed of ant in x-axis using x_raw<br>\r\n'vyfilt' -\u00a0instantaneous speed of ant in y-axis using y_raw<br>\r\n'movave_v'\u00a0- moving average of vfilt across 24 frames = 0.1 s<br>\r\n'movave_fr' - frames associated with movave_v<br>\r\n<br>\r\n'dist_90fr' - moving calculation of distance traveled over 90 frames = 375 ms<br>\r\n'x' -\u00a0removed x_raw data\u00a0where ant\u00a0is close to frame edge and when ant is stopped/moving slowly<br>\r\n'y' -\u00a0removed y_raw data where ant\u00a0is close to frame edge and when ant is stopped/moving slowly<br>\r\n'v' -\u00a0instantaneous speed of ant using x, y<br>\r\n'vx'\u00a0-\u00a0instantaneous speed of ant in x-axis using x<br>\r\n'vy'\u00a0-\u00a0instantaneous speed of ant in y-axis using y<br>\r\n'median_v' - median velocity of 'v'<br>\r\n'median_vx'\u00a0- median velocity of 'vx'<br>\r\n'median_vy' - median velocity of 'vy'<br>\r\n'sinuosity' - sinuosity calculation of trackway using x, y<br>\r\n<br>\r\n'angle_improved' -\u00a0raw OpenCV contour angle\u00a0output does not factor in facing. this uses antennae and comparisons across a tracked trailway to correct the angle to be the ant facing. it is then interpolated and smoothed<br>\r\n'frames_final' - frame number\u00a0associated with x, y</p>\r\n\r\n<p>\u00a0</p>\r\n\r\n<p>\u00a0</p>\r\n\r\n<p>LEAP TRACKING OUTPUT</p>\r\n\r\n<p>\u00a0'thorax_conf' - body center confidence<br>\r\n\u00a0'thorax_x' - body center x position<br>\r\n\u00a0'thorax_y' - body center y position</p>\r\n\r\n<p>\u00a0'neck_conf' - neck confidence<br>\r\n\u00a0'neck_x' - neck x position<br>\r\n\u00a0'neck_y' - neck y position</p>\r\n\r\n<p>\u00a0'antenna0_conf' - left antenna confidence\u00a0<br>\r\n\u00a0'antenna0_x' - left antenna tip x-position<br>\r\n\u00a0'antenna0_y'\u00a0- left antenna tip y-position<br>\r\n\u00a0'antenna1_conf' - right antenna confidence<br>\r\n\u00a0'antenna1_x'\u00a0- right antenna tip x-position<br>\r\n\u00a0'antenna1_y'\u00a0- right\u00a0antenna tip y-position</p>\r\n\r\n<p>\u00a0'joint0_conf' - left hindlimb<br>\r\n\u00a0'joint0_x',<br>\r\n\u00a0'joint0_y',<br>\r\n\u00a0'joint1_conf' - left midlimb<br>\r\n\u00a0'joint1_x',<br>\r\n\u00a0'joint1_y',<br>\r\n\u00a0'joint2_conf' - left forelimb<br>\r\n\u00a0'joint2_x',<br>\r\n\u00a0'joint2_y',<br>\r\n\u00a0'joint3_conf' - right\u00a0hindlimb<br>\r\n\u00a0'joint3_x',<br>\r\n\u00a0'joint3_y',<br>\r\n\u00a0'joint4_conf' - right midlimb<br>\r\n\u00a0'joint4_x',<br>\r\n\u00a0'joint4_y',<br>\r\n\u00a0'joint5_conf' - right forelimb<br>\r\n\u00a0'joint5_x',<br>\r\n\u00a0'joint5_y',</p>\r\n",
+  "relatedWorks": [
+    {
+      "relationship": "primary_article",
+      "identifierType": "DOI",
+      "identifier": "https://doi.org/10.1098/rsos.192068"
+    }
+  ],
+  "versionNumber": 3,
+  "versionStatus": "submitted",
+  "curationStatus": "Published",
+  "versionChanges": "metadata_changed",
+  "publicationDate": "2020-03-04",
+  "lastModificationDate": "2020-03-04",
+  "visibility": "public",
+  "sharingLink": "http://datadryad.org/dataset/doi:10.6075/J0RR1WM2",
+  "changedFields": [
+    "none"
+  ],
+  "license": "https://spdx.org/licenses/CC0-1.0.html",
+  "metrics": {
+    "views": 214,
+    "downloads": 22,
+    "citations": 1
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "name": "correlation",
+  "inputs": 2,
+  "states": 1,
+  "nodes": [
+    {
+      "indices": [
+        0,
+        1
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        0,
+        1
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        3,
+        4
+      ],
+      "weights": [
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        2,
+        5
+      ],
+      "weights": [
+        0.9,
+        0.1
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    }
+  ],
+  "outputs": [
+    6
+  ],
+  "state_outputs": [
+    6
+  ],
+  "description": "correlation",
+  "formula": "exponential uncentered cross-moment E[vx*command]; not Pearson coefficient",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0,
+        -1.0
+      ],
+      "initial_state": [
+        0.0
+      ],
+      "output": [
+        0.1
+      ],
+      "next_state": [
+        0.1
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0,
+        1.0
+      ],
+      "initial_state": [
+        0.1
+      ],
+      "output": [
+        0.19
+      ],
+      "next_state": [
+        0.19
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0
+      ],
+      "initial_state": [
+        0.19
+      ],
+      "output": [
+        0.171
+      ],
+      "next_state": [
+        0.171
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0
+      ],
+      "initial_state": [
+        0.171
+      ],
+      "output": [
+        0.1539
+      ],
+      "next_state": [
+        0.1539
+      ],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "sensor",
+      2
+    ],
+    [
+      "coordination",
+      0
+    ]
+  ],
+  "period": 1,
+  "ttl": 0.3,
+  "group": "cognitive"
+}

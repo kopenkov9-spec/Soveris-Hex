@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "name": "efficiency",
+  "inputs": 3,
+  "states": 0,
+  "nodes": [
+    {
+      "indices": [
+        0
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "relu"
+    },
+    {
+      "indices": [
+        0
+      ],
+      "weights": [
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "relu"
+    },
+    {
+      "indices": [
+        3,
+        4
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        1
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "relu"
+    },
+    {
+      "indices": [
+        1
+      ],
+      "weights": [
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "relu"
+    },
+    {
+      "indices": [
+        6,
+        7
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        5,
+        8,
+        2
+      ],
+      "weights": [
+        0.5,
+        0.5,
+        -0.3
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        9
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "signed"
+    }
+  ],
+  "outputs": [
+    10
+  ],
+  "state_outputs": [],
+  "description": "efficiency",
+  "formula": "(|vx|+|vy|)/2-.3*normalized_effort; engineering proxy, no energy budget",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "initial_state": [],
+      "output": [
+        1.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.7
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "sensor",
+      2
+    ],
+    [
+      "sensor",
+      3
+    ],
+    [
+      "sensor",
+      10
+    ]
+  ],
+  "period": 1,
+  "ttl": 0.3,
+  "group": "cognitive"
+}

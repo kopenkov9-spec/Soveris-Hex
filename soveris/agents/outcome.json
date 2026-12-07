@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "name": "outcome",
+  "inputs": 2,
+  "states": 0,
+  "nodes": [
+    {
+      "indices": [
+        0,
+        1
+      ],
+      "weights": [
+        0.8,
+        0.2
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        2
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "signed"
+    }
+  ],
+  "outputs": [
+    3
+  ],
+  "state_outputs": [],
+  "description": "outcome",
+  "formula": ".8*measured_outcome+.2*efficiency",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0,
+        -1.0
+      ],
+      "initial_state": [],
+      "output": [
+        -1.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0,
+        1.0
+      ],
+      "initial_state": [],
+      "output": [
+        1.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "sensor",
+      13
+    ],
+    [
+      "efficiency",
+      0
+    ]
+  ],
+  "period": 1,
+  "ttl": 0.3,
+  "group": "cognitive"
+}

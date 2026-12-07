@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "name": "sequence",
+  "inputs": 1,
+  "states": 1,
+  "nodes": [
+    {
+      "indices": [
+        0
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": -0.5,
+      "activation": "step"
+    },
+    {
+      "indices": [
+        1,
+        2
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        3
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "unit"
+    }
+  ],
+  "outputs": [
+    4
+  ],
+  "state_outputs": [
+    2
+  ],
+  "description": "sequence",
+  "formula": "falling edge of cue >= .5; recurrent two-state recognizer",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0
+      ],
+      "initial_state": [
+        0.0
+      ],
+      "output": [
+        0.0
+      ],
+      "next_state": [
+        0.0
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0
+      ],
+      "initial_state": [
+        0.0
+      ],
+      "output": [
+        0.0
+      ],
+      "next_state": [
+        1.0
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0
+      ],
+      "initial_state": [
+        1.0
+      ],
+      "output": [
+        1.0
+      ],
+      "next_state": [
+        0.0
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0
+      ],
+      "initial_state": [
+        0.0
+      ],
+      "output": [
+        0.0
+      ],
+      "next_state": [
+        0.0
+      ],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "sensor",
+      12
+    ]
+  ],
+  "period": 1,
+  "ttl": 0.3,
+  "group": "cognitive"
+}

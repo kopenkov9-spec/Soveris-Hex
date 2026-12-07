@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "name": "planning",
+  "inputs": 9,
+  "states": 0,
+  "nodes": [
+    {
+      "indices": [
+        6,
+        3
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        6,
+        3
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        9,
+        10
+      ],
+      "weights": [
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        0,
+        3,
+        11,
+        7
+      ],
+      "weights": [
+        1.0,
+        0.4,
+        0.2,
+        -1.6
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        6,
+        4
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        6,
+        4
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        13,
+        14
+      ],
+      "weights": [
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        1,
+        4,
+        15,
+        8
+      ],
+      "weights": [
+        0.6,
+        0.6,
+        0.2,
+        0.25
+      ],
+      "bias": -0.15,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        6,
+        5
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        6,
+        5
+      ],
+      "weights": [
+        1.0,
+        -1.0
+      ],
+      "bias": 0.0,
+      "activation": "square"
+    },
+    {
+      "indices": [
+        17,
+        18
+      ],
+      "weights": [
+        0.25,
+        -0.25
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        2,
+        5,
+        19,
+        8
+      ],
+      "weights": [
+        0.6,
+        0.6,
+        0.2,
+        -0.25
+      ],
+      "bias": -0.15,
+      "activation": "linear"
+    }
+  ],
+  "outputs": [
+    12,
+    16,
+    20
+  ],
+  "state_outputs": [],
+  "description": "planning",
+  "formula": "depth-1 action scores from goal projection, visible clearance and discounted outcome trace; no hidden map search",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.40000000000000013,
+        -1.4,
+        -0.9
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "initial_state": [],
+      "output": [
+        -2.220446049250313e-16,
+        1.5,
+        0.9999999999999999
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0,
+        -0.15,
+        -0.15
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [],
+      "output": [
+        0.0,
+        -0.15,
+        -0.15
+      ],
+      "next_state": [],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "actions",
+      4
+    ],
+    [
+      "actions",
+      5
+    ],
+    [
+      "actions",
+      6
+    ],
+    [
+      "sensor",
+      4
+    ],
+    [
+      "sensor",
+      5
+    ],
+    [
+      "sensor",
+      6
+    ],
+    [
+      "long_term",
+      0
+    ],
+    [
+      "risk",
+      0
+    ],
+    [
+      "short_memory",
+      0
+    ]
+  ],
+  "period": 3,
+  "ttl": 0.3,
+  "group": "cognitive"
+}

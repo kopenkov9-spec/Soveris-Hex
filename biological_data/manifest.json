@@ -1,0 +1,112 @@
+{
+  "source": "NeuroMechFly / DeepFly3D",
+  "commit": "6fdc6212bcf5b71fcd47bca119876c92092c2cd6",
+  "license": "Apache-2.0 (repository LICENSE; retained locally)",
+  "citation": "Lobato-Rios et al., NeuroMechFly, Nature Methods (2022), doi:10.1038/s41592-022-01466-7",
+  "data_kind": "real animal image-derived 3D pose estimates, tethered treadmill walking",
+  "individuals": {
+    "fly1": "train",
+    "fly2": "validation",
+    "fly3": "test"
+  },
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/NeLy-EPFL/NeuroMechFly/6fdc6212bcf5b71fcd47bca119876c92092c2cd6/LICENSE",
+      "path": "raw\\nmf\\LICENSE",
+      "bytes": 11409,
+      "sha256": "66258df4be550cd6216afe5b397a50f1e28c19ecc0ee1760c358a60a47052205",
+      "source_path": "LICENSE"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NeLy-EPFL/NeuroMechFly/6fdc6212bcf5b71fcd47bca119876c92092c2cd6/README.md",
+      "path": "raw\\nmf\\README.md",
+      "bytes": 12243,
+      "sha256": "4515cefe77336c98df244e97583f4ecae9b6282995c7a27661aa88823c1ec4b4",
+      "source_path": "README.md"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NeLy-EPFL/NeuroMechFly/6fdc6212bcf5b71fcd47bca119876c92092c2cd6/docs/angleprocessing.md",
+      "path": "raw\\nmf\\docs\\angleprocessing.md",
+      "bytes": 1712,
+      "sha256": "87d672297cafb2f91815a356f37bba20f75d1f7203f38e1573fff8ae7d39dde2",
+      "source_path": "docs/angleprocessing.md"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NeLy-EPFL/NeuroMechFly/6fdc6212bcf5b71fcd47bca119876c92092c2cd6/scripts/kinematic_replay/run_kinematic_replay",
+      "path": "raw\\nmf\\scripts\\kinematic_replay\\run_kinematic_replay",
+      "bytes": 5803,
+      "sha256": "c714bb4f569e2fcd74ea0399551dc129170191b743a1650b5d2cb9b7e2d0ef43",
+      "source_path": "scripts/kinematic_replay/run_kinematic_replay"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NeLy-EPFL/NeuroMechFly/6fdc6212bcf5b71fcd47bca119876c92092c2cd6/NeuroMechFly/experiments/kinematic_replay/kinematic_replay.py",
+      "path": "raw\\nmf\\NeuroMechFly\\experiments\\kinematic_replay\\kinematic_replay.py",
+      "bytes": 8429,
+      "sha256": "7c7070e209b58ab48048f33968f4bc086af0df6cb731151aeb61864c3797df14",
+      "source_path": "NeuroMechFly/experiments/kinematic_replay/kinematic_replay.py"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NeLy-EPFL/NeuroMechFly/6fdc6212bcf5b71fcd47bca119876c92092c2cd6/data/joint_tracking/walking/fly1/df3d/pose_result__210902_PR_Fly1.pkl",
+      "path": "raw\\nmf\\data\\joint_tracking\\walking\\fly1\\df3d\\pose_result__210902_PR_Fly1.pkl",
+      "bytes": 6082407,
+      "sha256": "0c8065efcbeb539d46708844d9bb67cf398b480fe3d007b43eb3d3a2949a001b",
+      "source_path": "data/joint_tracking/walking/fly1/df3d/pose_result__210902_PR_Fly1.pkl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NeLy-EPFL/NeuroMechFly/6fdc6212bcf5b71fcd47bca119876c92092c2cd6/data/joint_tracking/walking/fly1/ground_truth_contact.pkl",
+      "path": "raw\\nmf\\data\\joint_tracking\\walking\\fly1\\ground_truth_contact.pkl",
+      "bytes": 7276,
+      "sha256": "71ced9d1ded152dd513c38c6d90ef42e6d73102f2106ecc3e17b9fe645796294",
+      "source_path": "data/joint_tracking/walking/fly1/ground_truth_contact.pkl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NeLy-EPFL/NeuroMechFly/6fdc6212bcf5b71fcd47bca119876c92092c2cd6/data/joint_tracking/walking/fly1/df3d/treadmill_info__210902_PR_Fly1.pkl",
+      "path": "raw\\nmf\\data\\joint_tracking\\walking\\fly1\\df3d\\treadmill_info__210902_PR_Fly1.pkl",
+      "bytes": 221,
+      "sha256": "3d37e9819797dffbcfe0e2443322447069fb3cd5851f1153d6f80e4f6efea9c2",
+      "source_path": "data/joint_tracking/walking/fly1/df3d/treadmill_info__210902_PR_Fly1.pkl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NeLy-EPFL/NeuroMechFly/6fdc6212bcf5b71fcd47bca119876c92092c2cd6/data/joint_tracking/walking/fly2/df3d/pose_result__210902_PR_Fly2.pkl",
+      "path": "raw\\nmf\\data\\joint_tracking\\walking\\fly2\\df3d\\pose_result__210902_PR_Fly2.pkl",
+      "bytes": 6082606,
+      "sha256": "d491a2a68edc123ab8f8562732e272486b16518384c5e1a5e5f5c3b92cfa476a",
+      "source_path": "data/joint_tracking/walking/fly2/df3d/pose_result__210902_PR_Fly2.pkl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NeLy-EPFL/NeuroMechFly/6fdc6212bcf5b71fcd47bca119876c92092c2cd6/data/joint_tracking/walking/fly2/ground_truth_contact.pkl",
+      "path": "raw\\nmf\\data\\joint_tracking\\walking\\fly2\\ground_truth_contact.pkl",
+      "bytes": 7288,
+      "sha256": "2b32841b9f9c4400d030c4893b4ffe2d36e191e8c7ab414439b55e308f277e87",
+      "source_path": "data/joint_tracking/walking/fly2/ground_truth_contact.pkl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NeLy-EPFL/NeuroMechFly/6fdc6212bcf5b71fcd47bca119876c92092c2cd6/data/joint_tracking/walking/fly2/df3d/treadmill_info__210902_PR_Fly2.pkl",
+      "path": "raw\\nmf\\data\\joint_tracking\\walking\\fly2\\df3d\\treadmill_info__210902_PR_Fly2.pkl",
+      "bytes": 221,
+      "sha256": "82ffc79074777a76ba476ae918b4f33ce4bd0e564fa35e07369d74bb3a5a9517",
+      "source_path": "data/joint_tracking/walking/fly2/df3d/treadmill_info__210902_PR_Fly2.pkl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NeLy-EPFL/NeuroMechFly/6fdc6212bcf5b71fcd47bca119876c92092c2cd6/data/joint_tracking/walking/fly3/df3d/pose_result__210902_PR_Fly3.pkl",
+      "path": "raw\\nmf\\data\\joint_tracking\\walking\\fly3\\df3d\\pose_result__210902_PR_Fly3.pkl",
+      "bytes": 6082606,
+      "sha256": "8f992ff6e2475cb05bb4da51d698f2cb293c06c7d2290d6d0b47c029ebac8de7",
+      "source_path": "data/joint_tracking/walking/fly3/df3d/pose_result__210902_PR_Fly3.pkl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NeLy-EPFL/NeuroMechFly/6fdc6212bcf5b71fcd47bca119876c92092c2cd6/data/joint_tracking/walking/fly3/ground_truth_contact.pkl",
+      "path": "raw\\nmf\\data\\joint_tracking\\walking\\fly3\\ground_truth_contact.pkl",
+      "bytes": 7288,
+      "sha256": "0dac251fef9f30f39eb2445d9bfc7ac7ab4d822d46c0f6f45a63342b4a905806",
+      "source_path": "data/joint_tracking/walking/fly3/ground_truth_contact.pkl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NeLy-EPFL/NeuroMechFly/6fdc6212bcf5b71fcd47bca119876c92092c2cd6/data/joint_tracking/walking/fly3/df3d/treadmill_info__210902_PR_Fly3.pkl",
+      "path": "raw\\nmf\\data\\joint_tracking\\walking\\fly3\\df3d\\treadmill_info__210902_PR_Fly3.pkl",
+      "bytes": 221,
+      "sha256": "24b7bdb66bfdc95546dfbc8b514e5eb6815639e9cce7b9b89eed372936895e85",
+      "source_path": "data/joint_tracking/walking/fly3/df3d/treadmill_info__210902_PR_Fly3.pkl"
+    }
+  ]
+}

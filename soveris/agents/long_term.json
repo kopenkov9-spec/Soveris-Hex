@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "name": "long_term",
+  "inputs": 3,
+  "states": 1,
+  "nodes": [
+    {
+      "indices": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "weights": [
+        0.9,
+        0.06,
+        0.02,
+        0.02
+      ],
+      "bias": 0.0,
+      "activation": "linear"
+    },
+    {
+      "indices": [
+        4
+      ],
+      "weights": [
+        1.0
+      ],
+      "bias": 0.0,
+      "activation": "signed"
+    }
+  ],
+  "outputs": [
+    5
+  ],
+  "state_outputs": [
+    5
+  ],
+  "description": "long term",
+  "formula": "discounted outcome/association trace, time constant depends on activation rate",
+  "domain": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "provenance": "analytical; no statistical training",
+  "tests": [
+    {
+      "input": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "initial_state": [
+        0.0
+      ],
+      "output": [
+        -0.1
+      ],
+      "next_state": [
+        -0.1
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "initial_state": [
+        -0.1
+      ],
+      "output": [
+        0.009999999999999988
+      ],
+      "next_state": [
+        0.009999999999999988
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [
+        0.009999999999999988
+      ],
+      "output": [
+        0.008999999999999989
+      ],
+      "next_state": [
+        0.008999999999999989
+      ],
+      "atol": 2e-05
+    },
+    {
+      "input": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": [
+        0.008999999999999989
+      ],
+      "output": [
+        0.008099999999999991
+      ],
+      "next_state": [
+        0.008099999999999991
+      ],
+      "atol": 2e-05
+    }
+  ],
+  "ports": [
+    [
+      "benefit",
+      0
+    ],
+    [
+      "associative",
+      0
+    ],
+    [
+      "causal_hypothesis",
+      0
+    ]
+  ],
+  "period": 5,
+  "ttl": 0.3,
+  "group": "cognitive"
+}

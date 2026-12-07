@@ -1,0 +1,110 @@
+{
+  "_links": {
+    "self": {
+      "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.7k82t"
+    },
+    "stash:versions": {
+      "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.7k82t/versions"
+    },
+    "stash:version": {
+      "href": "/api/v2/versions/1795"
+    },
+    "stash:download": {
+      "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.7k82t/download"
+    },
+    "curies": [
+      {
+        "name": "stash",
+        "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+        "templated": "true"
+      }
+    ]
+  },
+  "identifier": "doi:10.5061/dryad.7k82t",
+  "id": 1790,
+  "storageSize": 89282606,
+  "relatedPublicationISSN": "0022-0949",
+  "title": "Data from: How to find home backwards? Locomotion and inter-leg coordination during rearward walking of Cataglyphis fortis desert ants",
+  "authors": [
+    {
+      "firstName": "Sarah Elisabeth",
+      "lastName": "Pfeffer",
+      "affiliation": "Universit\u00e4t Ulm",
+      "affiliationROR": "https://ror.org/032000t02",
+      "affiliations": [
+        {
+          "organization": "Universit\u00e4t Ulm",
+          "identifier": "https://ror.org/032000t02"
+        }
+      ]
+    },
+    {
+      "firstName": "Verena Luisa",
+      "lastName": "Wahl"
+    },
+    {
+      "firstName": "Matthias",
+      "lastName": "Wittlinger",
+      "affiliation": "Universit\u00e4t Ulm",
+      "affiliationROR": "https://ror.org/032000t02",
+      "affiliations": [
+        {
+          "organization": "Universit\u00e4t Ulm",
+          "identifier": "https://ror.org/032000t02"
+        }
+      ]
+    }
+  ],
+  "abstract": "For insects, flexibility in the performance of terrestrial locomotion is a vital part of facing the challenges of their often unpredictable environment. Arthropods such as scorpions and crustaceans can switch readily from forward to backward locomotion, but in insects this behaviour seems to be less common and, therefore, is only poorly understood. Here we present an example of spontaneous and persistent backward walking in Cataglyphis desert ants that allows us to investigate rearward locomotion within a natural context. When ants find a food item that is too large to be lifted up and to be carried in a normal forward-faced orientation, they will drag the load walking backwards to their home nest. A detailed examination of this behaviour reveals a surprising flexibility of the locomotor output. Compared with forward walks with regular tripod coordination, no main coordination pattern can be assigned to rearward walks. However, we often observed leg-pair-specific stepping patterns. The front legs frequently step with small stride lengths, while the middle and the hind legs are characterized by less numerous but larger strides. But still, these specializations show no rigidly fixed leg coupling, nor are they strictly embedded within a temporal context; therefore, they do not result in a repetitive coordination pattern. The individual legs act as separate units, most likely to better maintain stability during backward dragging.",
+  "keywords": [
+    "Walking",
+    "Backward locomotion",
+    "Inter-leg coordination",
+    "Cataglyphis fortis"
+  ],
+  "usageNotes": "<div class=\"o-metadata__file-usage-entry\"><h4 class=\"o-heading__level3-file-title\">supplementary video V1 (backward walking)</h4><div class=\"o-metadata__file-description\">Shown is an ant in backward locomotion dragging a large food item. Note that the walking pattern is irregular, without any tripod coordination.</div><div class=\"o-metadata__file-name\"></div></div><div class=\"o-metadata__file-usage-entry\"><h4 class=\"o-heading__level3-file-title\">supplementary video V2 (forward walking)</h4><div class=\"o-metadata__file-description\">Shown is an ant walking in tripod fashion during forward locomotion. Note that three legs are coupled and are swinging in unison, while the other three legs remain on the ground.</div><div class=\"o-metadata__file-name\"></div></div><div class=\"o-metadata__file-usage-entry\"><h4 class=\"o-heading__level3-file-title\">supplementary video V3 (forward pulling)</h4><div class=\"o-metadata__file-description\">Ants prefer to walk in forward-faced orientation, as long as the shape and weight of a food item makes this possible. Shown here is an example of an ant that has a food item that is too light-weight for backward dragging and the ant pushes the item forwards towards its home nest.</div><div class=\"o-metadata__file-name\"></div></div><div class=\"o-metadata__file-usage-entry\"><h4 class=\"o-heading__level3-file-title\">supplementary video V4 (backward tripod-like coordination)</h4><div class=\"o-metadata__file-description\">Shown is an ant in backward locomotion. Generally, a detailed analysis of the ants\u2019 inter-leg coordination revealed an irregular locomotion during backward walking. However, in this video we find the tendency that the legs of one tripod group are swinging more or less simultaneously. This indicates that backward tripod coordination is per se possible.</div><div class=\"o-metadata__file-name\"></div></div>",
+  "locations": [
+    {
+      "place": "34.53\u00b0N"
+    },
+    {
+      "place": "Tunisia (34.53\u00b0N"
+    },
+    {
+      "place": "10.54\u00b0E"
+    },
+    {
+      "place": "Mahar\u00e8s"
+    },
+    {
+      "place": "Tunisia"
+    },
+    {
+      "place": "10.54\u00b0E)"
+    }
+  ],
+  "relatedWorks": [
+    {
+      "relationship": "primary_article",
+      "identifierType": "DOI",
+      "identifier": "https://doi.org/10.1242/jeb.137778"
+    }
+  ],
+  "versionNumber": 1,
+  "versionStatus": "submitted",
+  "curationStatus": "Published",
+  "versionChanges": "none",
+  "publicationDate": "2016-07-20",
+  "lastModificationDate": "2020-06-24",
+  "visibility": "public",
+  "sharingLink": "http://datadryad.org/dataset/doi:10.5061/dryad.7k82t",
+  "changedFields": [
+    "none"
+  ],
+  "license": "https://spdx.org/licenses/CC0-1.0.html",
+  "metrics": {
+    "views": 536,
+    "downloads": 56,
+    "citations": 0
+  }
+}
